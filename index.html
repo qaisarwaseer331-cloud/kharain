@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خبریں - تازہ ترین اردو نیوز</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <div class="header-top">
+            <div class="logo">
+                <h1>اخبار <span>پاکستان</span></h1>
+            </div>
+            <div class="date-time" id="current-time">
+                <!-- Time will be injected via JS -->
+            </div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home" class="active">صفحہ اول</a></li>
+                <li><a href="#national">قومی خبریں</a></li>
+                <li><a href="#international">عالمی خبریں</a></li>
+                <li><a href="#business">کاروبار</a></li>
+                <li><a href="#sports">کھیل</a></li>
+                <li><a href="#entertainment">شوبز</a></li>
+                <li><a href="#weather">موسم</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="news-ticker-container">
+        <div class="ticker-label">تازہ ترین</div>
+        <div class="ticker-wrap">
+            <div class="ticker-content" id="breaking-ticker">
+                <span class="ticker-item">ایران اور اسرائیل کے درمیان جنگ؛ تہران سمیت مختلف شہروں پر حملے کی
+                    اطلاعات۔</span>
+                <span class="ticker-item">اسرائیلی حملوں کے بعد ایران کی جانب سے جوابی کارروائی کا دعویٰ، خطے میں کشیدگی
+                    عروج پر۔</span>
+                <span class="ticker-item">سٹاک مارکیٹ میں زبردست تیزی، 100 انڈیکس میں 500 پوائنٹس کا اضافہ۔</span>
+                <span class="ticker-item">ملک بھر میں مون سون بارشوں کا نیا سلسلہ شروع ہونے کا امکان۔</span>
+                <span class="ticker-item">قومی کرکٹ ٹیم نے شاندار کارکردگی دکھاتے ہوئے میچ جیت لیا۔</span>
+                <span class="ticker-item">حکومت کا پیٹرولیم مصنوعات کی قیمتوں میں کمی کا اعلان۔</span>
+                <span class="ticker-item">عالمی رہنماؤں کا ماحولیاتی تبدیلیوں پر ہنگامی اجلاس آج ہوگا۔</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Layout -->
+    <main class="main-container">
+
+        <!-- Left/Main Column: Featured and Categories -->
+        <div class="content-column">
+
+            <!-- Featured Article -->
+            <section class="featured-section">
+                <div class="featured-card">
+                    <img src="file:///C:/Users/Qasir/.gemini/antigravity/brain/16039a67-4ba3-4638-9ed5-950fc00e3aa0/iran_israel_war_main_1772270601292.png"
+                        alt="News Image">
+                    <div class="featured-overlay">
+                        <span class="category-badge badge-international">عالمی خبریں</span>
+                        <a href="article.html" style="color:white; text-decoration:none;">
+                            <h2>ایران اور اسرائیل کے درمیان براہ راست تصادم، مشرق وسطیٰ میں تشویشناک صورتحال</h2>
+                        </a>
+                        <p>اسرائیل کی جانب سے تہران سمیت دیگر شہروں پر حملوں کی اطلاعات، اور امریکا کی شمولیت کی تصدیق۔
+                            جواب میں ایران کی جانب سے بھی میزائل داغے جانے کی اطلاعات سامنے آئی ہیں۔ <a
+                                href="article.html" style="color: #ffda79; text-decoration: underline;">مزید
+                                پڑھیں...</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories Grid -->
+            <section class="categories-grid">
+
+                <!-- Category: International -->
+                <div class="category-block border-international" id="international">
+                    <h3 class="category-title bg-international">عالمی خبریں</h3>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="file:///C:/Users/Qasir/.gemini/antigravity/brain/16039a67-4ba3-4638-9ed5-950fc00e3aa0/iran_israel_war_thumb_1772270655974.png"
+                                alt="International">
+                            <div class="news-item-content">
+                                <h4>ایران کا اسرائیل کے حملے پر سخت ردعمل کا انتباہ</h4>
+                                <p>ایرانی حکام کے مطابق اسرائیل کی جانب سے کی جانے والی جارحیت کا بھرپور اور منہ توڑ
+                                    جواب دیا جائے گا۔</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="International">
+                            <div class="news-item-content">
+                                <h4>اقوام متحدہ کی جنرل اسمبلی کا اجلاس جاری</h4>
+                                <p>مختلف ممالک کے رہنما اہم عالمی مسائل پر خطاب کر رہے ہیں۔</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="International">
+                            <div class="news-item-content">
+                                <h4>ٹیکنالوجی کمپنیوں کا نیا اتحاد</h4>
+                                <p>سلیکون ویلی کی بڑی کمپنیوں نے مصنوعی ذہانت پر مشترکہ لائحہ عمل تیار کر لیا۔</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category: Business -->
+                <div class="category-block border-business" id="business">
+                    <h3 class="category-title bg-business">کاروبار</h3>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Business">
+                            <div class="news-item-content">
+                                <h4>سونے کی قیمتوں میں غیر معمولی کمی</h4>
+                                <p>عالمی منڈی میں سونے کے نرخوں میں نمایاں کمی دیکھی جا رہی ہے۔</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Business">
+                            <div class="news-item-content">
+                                <h4>آئی ٹی برآمدات میں ریکارڈ اضافہ</h4>
+                                <p>رواں مالی سال کے دوران آئی ٹی کے شعبے میں برآمدات نے تمام ریکارڈ توڑ دیے۔</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category: Sports -->
+                <div class="category-block border-sports" id="sports">
+                    <h3 class="category-title bg-sports">کھیل</h3>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1540747913346-19e32fc3e6c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Sports">
+                            <div class="news-item-content">
+                                <h4>ٹی 20 ورلڈ کپ: سنسنی خیز مقابلے متوقع</h4>
+                                <p>ٹیموں کی تیاریاں آخری مراحل میں داخل، شائقین میں جوش و خروش۔</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category: Entertainment -->
+                <div class="category-block border-entertainment" id="entertainment">
+                    <h3 class="category-title bg-entertainment">شوبز</h3>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Entertainment">
+                            <div class="news-item-content">
+                                <h4>نئی پاکستانی فلم کا ٹریلر جاری</h4>
+                                <p>فلم شائقین کی طویل انتظار کے بعد بلاک بسٹر فلم کا پہلا ٹریلر منظورِ عام پر آ گیا۔</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category: Weather -->
+                <div class="category-block border-weather" id="weather">
+                    <h3 class="category-title bg-weather">موسم</h3>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="https://images.unsplash.com/photo-1506744015699-b14e39a3f29b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Weather">
+                            <div class="news-item-content">
+                                <h4>شمالی علاقہ جات میں شدید برف باری</h4>
+                                <p>محکمہ موسمیات نے سیاحوں کو محتاط رہنے کی ہدایت کر دی۔</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- Right/Sidebar Column: Submit Article Form -->
+        <aside class="sidebarColumn">
+            <div class="submit-article-widget">
+                <h3><i class="fas fa-edit"></i> اپنا آرٹیکل لکھیں</h3>
+                <p>تازہ ترین خبر یا اپنا تبصرہ شائع کریں۔</p>
+                <form id="article-form">
+                    <div class="form-group">
+                        <label for="article-title">عنوان:</label>
+                        <input type="text" id="article-title" placeholder="آرٹیکل کا عنوان درج کریں..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="article-category">زمرہ (کیٹیگری):</label>
+                        <select id="article-category" required>
+                            <option value="">زمرہ منتخب کریں</option>
+                            <option value="national">قومی خبریں</option>
+                            <option value="international">عالمی خبریں</option>
+                            <option value="business">کاروبار</option>
+                            <option value="sports">کھیل</option>
+                            <option value="entertainment">شوبز</option>
+                            <option value="weather">موسم</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="article-content">تفصیل:</label>
+                        <textarea id="article-content" rows="6" placeholder="اپنی خبر یا آرٹیکل یہاں لکھیں..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">آرٹیکل شائع کریں <i
+                            class="fas fa-paper-plane"></i></button>
+                    <div id="form-message" class="form-message hidden"></div>
+                </form>
+            </div>
+
+            <!-- Recently Submitted Articles (Dynamic) -->
+            <div class="recent-submissions-widget">
+                <h3>تازہ ترین شامل کردہ</h3>
+                <div id="recent-articles-list">
+                    <!-- Automatically populated by JS -->
+                    <p class="empty-state">ابھی تک کوئی نیا آرٹیکل شامل نہیں کیا گیا۔</p>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">اخبار <span>پاکستان</span></div>
+            <p>معیاری اور مستند خبروں کا واحد ذریعہ۔ ہمارے ساتھ جڑے رہیں۔</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 اخبار پاکستان۔ جملہ حقوق محفوظ ہیں۔
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
